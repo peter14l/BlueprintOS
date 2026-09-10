@@ -1,0 +1,247 @@
+{
+  "D:\\BlueprintOS\\package.json": {
+    "mtime": 1789052564.7432058,
+    "ast_hash": "3a4f9309a300ac706d80bc433dc8a13d",
+    "semantic_hash": "3a4f9309a300ac706d80bc433dc8a13d"
+  },
+  "D:\\BlueprintOS\\postcss.config.js": {
+    "mtime": 1788892576.206988,
+    "ast_hash": "844e5b7b7fb527a3bf793f9fa652b65c",
+    "semantic_hash": "844e5b7b7fb527a3bf793f9fa652b65c"
+  },
+  "D:\\BlueprintOS\\src\\App.tsx": {
+    "mtime": 1788916960.4825013,
+    "ast_hash": "a583e42eaa8edb99cababc1ef80c4e31",
+    "semantic_hash": "a583e42eaa8edb99cababc1ef80c4e31"
+  },
+  "D:\\BlueprintOS\\src\\auth\\authStore.ts": {
+    "mtime": 1788893269.828372,
+    "ast_hash": "f7c2a794b7aaa23a78809fa679577bde",
+    "semantic_hash": "f7c2a794b7aaa23a78809fa679577bde"
+  },
+  "D:\\BlueprintOS\\src\\codegen\\dockerComposeGenerator.ts": {
+    "mtime": 1788893133.4105983,
+    "ast_hash": "954db0c57a789ae94770c08db1b9f84e",
+    "semantic_hash": "954db0c57a789ae94770c08db1b9f84e"
+  },
+  "D:\\BlueprintOS\\src\\codegen\\index.ts": {
+    "mtime": 1788893003.2971299,
+    "ast_hash": "88fba958dc6b204052f4c9c70168de7d",
+    "semantic_hash": "88fba958dc6b204052f4c9c70168de7d"
+  },
+  "D:\\BlueprintOS\\src\\codegen\\playwrightGenerator.ts": {
+    "mtime": 1788893159.4388628,
+    "ast_hash": "4fb4e9e50e7e9f039245b24045632b95",
+    "semantic_hash": "4fb4e9e50e7e9f039245b24045632b95"
+  },
+  "D:\\BlueprintOS\\src\\codegen\\supabaseSqlGenerator.ts": {
+    "mtime": 1788917842.0664563,
+    "ast_hash": "c63b404b5776bf4a9d803e4004d8318d",
+    "semantic_hash": "c63b404b5776bf4a9d803e4004d8318d"
+  },
+  "D:\\BlueprintOS\\src\\components\\CanvasControls.tsx": {
+    "mtime": 1788892770.934096,
+    "ast_hash": "84657c018edc19f224a8cf91072eacfc",
+    "semantic_hash": "84657c018edc19f224a8cf91072eacfc"
+  },
+  "D:\\BlueprintOS\\src\\components\\CanvasHeader.tsx": {
+    "mtime": 1788893327.1162188,
+    "ast_hash": "d0792d3612dc0ef35063fb1ffeb7a69c",
+    "semantic_hash": "d0792d3612dc0ef35063fb1ffeb7a69c"
+  },
+  "D:\\BlueprintOS\\src\\components\\CanvasNode.tsx": {
+    "mtime": 1788917913.2878146,
+    "ast_hash": "f36754247f5be15c7884a1219bbbfff0",
+    "semantic_hash": "f36754247f5be15c7884a1219bbbfff0"
+  },
+  "D:\\BlueprintOS\\src\\components\\CodeDrawer.tsx": {
+    "mtime": 1788893359.7395444,
+    "ast_hash": "1ac81fd057300c55a1e06f8be62d3347",
+    "semantic_hash": "1ac81fd057300c55a1e06f8be62d3347"
+  },
+  "D:\\BlueprintOS\\src\\components\\CommandPalette.tsx": {
+    "mtime": 1788916979.625945,
+    "ast_hash": "a22900ee6f24b3250141a34e55b0c4f2",
+    "semantic_hash": "a22900ee6f24b3250141a34e55b0c4f2"
+  },
+  "D:\\BlueprintOS\\src\\components\\CookieConsentBanner.tsx": {
+    "mtime": 1788916853.4836876,
+    "ast_hash": "620d43426241dd01cfb2a3698bf48219",
+    "semantic_hash": "620d43426241dd01cfb2a3698bf48219"
+  },
+  "D:\\BlueprintOS\\src\\components\\ErrorBoundary.tsx": {
+    "mtime": 1788916984.3787673,
+    "ast_hash": "d5dca550e264925797436f7acfbebfb4",
+    "semantic_hash": "d5dca550e264925797436f7acfbebfb4"
+  },
+  "D:\\BlueprintOS\\src\\components\\GlowingBackground.tsx": {
+    "mtime": 1788916520.1411955,
+    "ast_hash": "baa6bbff4973b0c1e162ecaf7099ca84",
+    "semantic_hash": "baa6bbff4973b0c1e162ecaf7099ca84"
+  },
+  "D:\\BlueprintOS\\src\\components\\InfiniteCanvas.tsx": {
+    "mtime": 1788917893.90836,
+    "ast_hash": "6b3a551a9e1081138b34a33ac0f6eb46",
+    "semantic_hash": "6b3a551a9e1081138b34a33ac0f6eb46"
+  },
+  "D:\\BlueprintOS\\src\\components\\LandingPage.tsx": {
+    "mtime": 1788916966.9447603,
+    "ast_hash": "351f3b7b5f6c38a5522e4c4807266d01",
+    "semantic_hash": "351f3b7b5f6c38a5522e4c4807266d01"
+  },
+  "D:\\BlueprintOS\\src\\components\\LoginModal.tsx": {
+    "mtime": 1788893280.1266022,
+    "ast_hash": "fdb0f4e7948b8dad8d83f9236161ed1a",
+    "semantic_hash": "fdb0f4e7948b8dad8d83f9236161ed1a"
+  },
+  "D:\\BlueprintOS\\src\\components\\NodeInspector.tsx": {
+    "mtime": 1788917873.2827487,
+    "ast_hash": "6787f89fad5ed9f6acea77339f9e9dc3",
+    "semantic_hash": "6787f89fad5ed9f6acea77339f9e9dc3"
+  },
+  "D:\\BlueprintOS\\src\\components\\NotFoundPage.tsx": {
+    "mtime": 1788916654.5568995,
+    "ast_hash": "5df40352e94a98dd149d3163842490d9",
+    "semantic_hash": "5df40352e94a98dd149d3163842490d9"
+  },
+  "D:\\BlueprintOS\\src\\components\\PrivacyPolicyPage.tsx": {
+    "mtime": 1788916678.583245,
+    "ast_hash": "952fb8d63472ca3588e46b16e52669ed",
+    "semantic_hash": "952fb8d63472ca3588e46b16e52669ed"
+  },
+  "D:\\BlueprintOS\\src\\components\\TermsOfServicePage.tsx": {
+    "mtime": 1788916665.2802763,
+    "ast_hash": "6cd6a4b0684bcad98b977aaa974a446a",
+    "semantic_hash": "6cd6a4b0684bcad98b977aaa974a446a"
+  },
+  "D:\\BlueprintOS\\src\\core\\canvasStore.ts": {
+    "mtime": 1788917819.627484,
+    "ast_hash": "db8c9f73480f7c7feadc9a1743a1f638",
+    "semantic_hash": "db8c9f73480f7c7feadc9a1743a1f638"
+  },
+  "D:\\BlueprintOS\\src\\core\\coordinates.ts": {
+    "mtime": 1788892613.8617952,
+    "ast_hash": "6cec62c147fdd932857e9986334fa17d",
+    "semantic_hash": "6cec62c147fdd932857e9986334fa17d"
+  },
+  "D:\\BlueprintOS\\src\\core\\spatial.ts": {
+    "mtime": 1788892622.915375,
+    "ast_hash": "a74987508f768c6509b7955aec6f5a8e",
+    "semantic_hash": "a74987508f768c6509b7955aec6f5a8e"
+  },
+  "D:\\BlueprintOS\\src\\hooks\\useCanvasHotkeys.ts": {
+    "mtime": 1788892666.816531,
+    "ast_hash": "1a71ad00901ab6456af0b4bab5a77cd5",
+    "semantic_hash": "1a71ad00901ab6456af0b4bab5a77cd5"
+  },
+  "D:\\BlueprintOS\\src\\main.tsx": {
+    "mtime": 1788892733.8553357,
+    "ast_hash": "c39a9f91aa52abfca5a0bcdd269a71a7",
+    "semantic_hash": "c39a9f91aa52abfca5a0bcdd269a71a7"
+  },
+  "D:\\BlueprintOS\\src\\parser\\dockerComposeParser.ts": {
+    "mtime": 1788893137.5210602,
+    "ast_hash": "3d6dcc891ba55e1d3b176f7580706e1c",
+    "semantic_hash": "3d6dcc891ba55e1d3b176f7580706e1c"
+  },
+  "D:\\BlueprintOS\\src\\types\\blueprint.ts": {
+    "mtime": 1788893222.4383914,
+    "ast_hash": "5c0dc04fea1423d70f4e4995a2da859e",
+    "semantic_hash": "5c0dc04fea1423d70f4e4995a2da859e"
+  },
+  "D:\\BlueprintOS\\src\\types\\canvas.ts": {
+    "mtime": 1788892606.6127808,
+    "ast_hash": "23fc9bfd889706d0b5257c9e4272d653",
+    "semantic_hash": "23fc9bfd889706d0b5257c9e4272d653"
+  },
+  "D:\\BlueprintOS\\tailwind.config.js": {
+    "mtime": 1788892576.2056353,
+    "ast_hash": "f37e23244f16509a8dd3726568a92773",
+    "semantic_hash": "f37e23244f16509a8dd3726568a92773"
+  },
+  "D:\\BlueprintOS\\tests\\codegen\\dockerCompose.test.ts": {
+    "mtime": 1788893149.1499016,
+    "ast_hash": "c612dfb25836d7845ae1173243ce8711",
+    "semantic_hash": "c612dfb25836d7845ae1173243ce8711"
+  },
+  "D:\\BlueprintOS\\tests\\codegen\\playwright.test.ts": {
+    "mtime": 1788893075.6986809,
+    "ast_hash": "583ddb2b9d4399bb717a5e1046d3998e",
+    "semantic_hash": "583ddb2b9d4399bb717a5e1046d3998e"
+  },
+  "D:\\BlueprintOS\\tests\\codegen\\supabaseSql.test.ts": {
+    "mtime": 1788893069.3379917,
+    "ast_hash": "3bb68d575a3d07ea1695abe412b2ee03",
+    "semantic_hash": "3bb68d575a3d07ea1695abe412b2ee03"
+  },
+  "D:\\BlueprintOS\\tests\\core\\canvasStore.test.ts": {
+    "mtime": 1788917898.488429,
+    "ast_hash": "ed11ab3d158acdf9669a79e30d470491",
+    "semantic_hash": "ed11ab3d158acdf9669a79e30d470491"
+  },
+  "D:\\BlueprintOS\\tests\\core\\consent.test.ts": {
+    "mtime": 1788916835.3321354,
+    "ast_hash": "4f77d8f3684ce5d33a0eb6cf263107ca",
+    "semantic_hash": "4f77d8f3684ce5d33a0eb6cf263107ca"
+  },
+  "D:\\BlueprintOS\\tests\\core\\coordinates.test.ts": {
+    "mtime": 1788893172.0737276,
+    "ast_hash": "98dc87c73b5ed3ccfe334822cd77d65a",
+    "semantic_hash": "98dc87c73b5ed3ccfe334822cd77d65a"
+  },
+  "D:\\BlueprintOS\\tests\\core\\spatial.test.ts": {
+    "mtime": 1788893166.3932197,
+    "ast_hash": "9531cd63c781d15501c726223ba838f2",
+    "semantic_hash": "9531cd63c781d15501c726223ba838f2"
+  },
+  "D:\\BlueprintOS\\tests\\parser\\dockerComposeParser.test.ts": {
+    "mtime": 1788893093.7745364,
+    "ast_hash": "54516f9001fa7d9e103942de4f91ff63",
+    "semantic_hash": "54516f9001fa7d9e103942de4f91ff63"
+  },
+  "D:\\BlueprintOS\\tsconfig.json": {
+    "mtime": 1788892565.0265636,
+    "ast_hash": "768d4cdde525e776db395f3f2055ec36",
+    "semantic_hash": "768d4cdde525e776db395f3f2055ec36"
+  },
+  "D:\\BlueprintOS\\tsconfig.node.json": {
+    "mtime": 1788892565.0279317,
+    "ast_hash": "8bee252698fdf62f604ac153463f4b44",
+    "semantic_hash": "8bee252698fdf62f604ac153463f4b44"
+  },
+  "D:\\BlueprintOS\\vite.config.ts": {
+    "mtime": 1789052652.4009962,
+    "ast_hash": "a24eb97da37e4aea2dd4a8c2cad12794",
+    "semantic_hash": "a24eb97da37e4aea2dd4a8c2cad12794"
+  },
+  "D:\\BlueprintOS\\DESIGN.md": {
+    "mtime": 1788892510.0817292,
+    "ast_hash": "d0b814cf73b5b2b799665a3201bd75c5",
+    "semantic_hash": "d0b814cf73b5b2b799665a3201bd75c5"
+  },
+  "D:\\BlueprintOS\\PRD.md": {
+    "mtime": 1788892491.9491794,
+    "ast_hash": "f9771a1a65b2e85da8ffb36a114e2681",
+    "semantic_hash": "f9771a1a65b2e85da8ffb36a114e2681"
+  },
+  "D:\\BlueprintOS\\README.md": {
+    "mtime": 1789052715.8814132,
+    "ast_hash": "9850142acb26a3fa65d5c6805d209055",
+    "semantic_hash": "9850142acb26a3fa65d5c6805d209055"
+  },
+  "D:\\BlueprintOS\\index.html": {
+    "mtime": 1788916944.885477,
+    "ast_hash": "01519e303f9317a62afe0786a0c34f0a",
+    "semantic_hash": "01519e303f9317a62afe0786a0c34f0a"
+  },
+  "D:\\BlueprintOS\\server.ts": {
+    "mtime": 1789052557.9913013,
+    "ast_hash": "8f98cf9f8201021ac38d1722117a5275",
+    "semantic_hash": "8f98cf9f8201021ac38d1722117a5275"
+  },
+  "D:\\BlueprintOS\\.github\\workflows\\deploy-pages.yml": {
+    "mtime": 1789052645.7955754,
+    "ast_hash": "c19e8e6260629090eda417c42101bdd5",
+    "semantic_hash": "c19e8e6260629090eda417c42101bdd5"
+  }
+}
