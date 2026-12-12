@@ -128,7 +128,7 @@ Open `http://localhost:3000` to launch the interactive canvas.
 ```bash
 npm run server
 ```
-Runs the ultra-fast Hono + SQLite backend at `http://localhost:3001` with automated schema migrations and WAL journaling.
+Runs the ultra-fast Hono + SQLite backend at `http://localhost:3001` with automated schema migrations and WAL journaling. This server also powers the early-access waitlist (`POST /api/waitlist`, `GET /api/waitlist/count`).
 
 ### 4. Running Tests & Compilers
 ```bash
@@ -140,6 +140,8 @@ npm test
 npm run build
 ```
 Builds optimized production assets into `dist/` ready for static hosting.
+
+> **Waitlist in production:** GitHub Pages is static — the signup form needs a live endpoint. Set the `BLUEPRINT_API_URL` repository secret (e.g. your deployed server on Render/Railway/Fly) and the deploy workflow bakes it in as `VITE_BLUEPRINT_API_URL`. Locally it defaults to `http://localhost:3001`.
 
 ---
 

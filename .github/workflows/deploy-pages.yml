@@ -34,8 +34,10 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: Build Application
+- name: Build Application
         run: npm run build
+        env:
+          VITE_BLUEPRINT_API_URL: ${{ secrets.BLUEPRINT_API_URL }}
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

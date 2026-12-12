@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { GlowingBackground } from "./GlowingBackground";
+import { WaitlistForm } from "./WaitlistForm";
 import {
   ArrowRight,
   Cpu,
@@ -300,21 +301,17 @@ test.describe("E-Commerce Order Verification Flow", () => {
           Eliminate documentation drift. BlueprintOS lets tech leads, developers, and QA construct an authoritative dual-mode canvas that compiles into Docker Compose, Supabase schemas, and Playwright suites in one click.
         </p>
 
-        <div ref={ctaRef} className="flex flex-col sm:flex-row items-center justify-center gap-3">
-          <button
-            onClick={onEnterCanvas}
-            className="w-full sm:w-auto h-11 px-7 rounded-md bg-accent-primary hover:bg-accent-primary/90 text-white font-medium text-sm flex items-center justify-center space-x-2.5 transition-all shadow-md active:scale-95 group"
-          >
-            <span>Open Interactive Canvas</span>
-            <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-          </button>
-          <button
-            onClick={onOpenLogin}
-            className="w-full sm:w-auto h-11 px-6 rounded-md border border-border-strong bg-surface-panel hover:bg-surface-subtle text-text-primary font-medium text-sm flex items-center justify-center space-x-2 transition-colors font-mono"
-          >
-            <Terminal className="w-4 h-4 text-text-muted" />
-            <span>Connect Workspace</span>
-          </button>
+<div ref={ctaRef} className="max-w-xl mx-auto">
+          <WaitlistForm source="linkedin" />
+          <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <button
+              onClick={onEnterCanvas}
+              className="w-full sm:w-auto h-11 px-6 rounded-md border border-border-strong bg-surface-panel hover:bg-surface-subtle text-text-primary font-medium text-xs flex items-center justify-center space-x-2 transition-colors font-mono"
+            >
+              <Terminal className="w-4 h-4 text-text-muted" />
+              <span>Skip — open the canvas</span>
+            </button>
+          </div>
         </div>
 
         {/* Live Metrics Row */}
@@ -627,17 +624,11 @@ test.describe("E-Commerce Order Verification Flow", () => {
           <h3 className="text-2xl font-semibold tracking-tight">
             Ready to design your living software blueprint?
           </h3>
-          <p className="text-sm text-text-secondary max-w-xl mx-auto">
-            Open the infinite canvas now. Test architecture compiling and Playwright generation instantly in your browser.
+<p className="text-sm text-text-secondary max-w-xl mx-auto">
+            The private release is building now. Join the early-access queue and Open the infinite canvas while you wait.
           </p>
-          <div className="pt-2 flex justify-center">
-            <button
-              onClick={onEnterCanvas}
-              className="h-10 px-6 rounded-md bg-accent-primary hover:bg-accent-primary/90 text-white font-medium text-xs flex items-center space-x-2 transition-all shadow-md active:scale-95"
-            >
-              <span>Launch Canvas Workspace</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </button>
+          <div className="pt-2">
+            <WaitlistForm source="linkedin" />
           </div>
         </div>
       </section>
